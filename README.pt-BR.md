@@ -6,8 +6,6 @@
 
 Bulma Admin / Angular é a versão Angular do layout admin em Bulma: a mesma identidade visual e as mesmas 25 páginas dos templates Vue e React, construída com componentes standalone do Angular 19. Toda rota é carregada de forma lazy com `loadComponent`, o estado da aplicação (auth, menu, ui) fica em services baseados em signals, e o acesso às rotas é controlado por `authGuard` e `guestGuard`. A autenticação é simulada, então o app inteiro roda sem backend. Inclui tema claro e escuro, três idiomas via Transloco e service worker para suporte a PWA.
 
-Preview ao vivo: https://template.dev.br/preview/bulma-admin-angular/
-
 ## Páginas incluídas
 
 25 componentes standalone de página em `src/app/pages/`:
@@ -114,11 +112,7 @@ Este repositório é uma das cinco implementações do mesmo layout admin em Bul
 - Laravel 11 + Blade: https://github.com/danilo62x/bulma-admin-laravel
 - HTML estático: https://github.com/danilo62x/bulma-admin-html
 
-O catálogo completo de templates gratuitos e pagos está em https://template.dev.br
-
-## Apoie o projeto
-
-Este template é gratuito e licenciado sob MIT. Se ele economizou seu tempo, você pode apoiar o trabalho com uma doação em https://template.dev.br/doar?template=bulma-admin-angular
+Mais templates gratuitos (painéis admin, sistemas por segmento e apps Flutter): https://github.com/danilo62x?tab=repositories
 
 ## Licença
 
